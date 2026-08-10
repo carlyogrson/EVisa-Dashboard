@@ -1,0 +1,33 @@
+:root {
+  --primary: #0f6e5c; --primary-dark: #0a4d40; --accent: #e8b64a;
+  --bg: #f4f6f6; --card: #ffffff; --text: #1c2b28; --muted: #6b7a76; --danger: #d1495b;
+}
+* { box-sizing: border-box; }
+body { margin: 0; font-family: 'Segoe UI', Tahoma, sans-serif; background: var(--bg); color: var(--text); direction: rtl; }
+.layout { display: flex; min-height: 100vh; }
+.sidebar { width: 220px; background: var(--primary-dark); color: white; padding: 20px 14px; }
+.sidebar h2 { font-size: 18px; margin-bottom: 24px; }
+.sidebar a { display: block; color: #d9ece7; text-decoration: none; padding: 10px 8px; border-radius: 8px; margin-bottom: 4px; font-size: 14px; }
+.sidebar a.active, .sidebar a:hover { background: rgba(255,255,255,.12); color: white; }
+.main { flex: 1; padding: 24px; }
+.card { background: var(--card); border-radius: 12px; padding: 18px; box-shadow: 0 2px 8px rgba(0,0,0,.05); margin-bottom: 16px; }
+.grid-stats { display: grid; grid-template-columns: repeat(auto-fit, minmax(140px,1fr)); gap: 14px; margin-bottom: 20px; }
+.stat { background: white; border-radius: 12px; padding: 16px; text-align: center; }
+.stat .num { font-size: 26px; font-weight: 700; color: var(--primary); }
+table { width: 100%; border-collapse: collapse; }
+th, td { text-align: right; padding: 10px 8px; border-bottom: 1px solid #eee; font-size: 14px; }
+th { color: var(--muted); font-weight: 600; }
+tr:hover { background: #fafafa; cursor: pointer; }
+.badge { padding: 3px 10px; border-radius: 20px; font-size: 12px; font-weight: 600; }
+.badge.pending { background: #fff3cd; color: #8a6d1a; }
+.badge.review { background: #d6ecff; color: #0d5aa7; }
+.badge.approved { background: #d7f5df; color: #1e7d3a; }
+.badge.rejected { background: #fbdada; color: #a12f3d; }
+.badge.draft { background: #eee; color: #666; }
+.btn { padding: 9px 16px; border: none; border-radius: 8px; background: var(--primary); color: white; cursor: pointer; font-weight: 600; }
+.btn.danger { background: var(--danger); }
+.btn.outline { background: white; color: var(--primary); border: 1px solid var(--primary); }
+input, select, textarea { padding: 9px; border-radius: 8px; border: 1px solid #d7ddda; font-size: 14px; }
+.filters { display: flex; gap: 10px; margin-bottom: 14px; flex-wrap: wrap; }
+.login-wrap { display: flex; align-items: center; justify-content: center; min-height: 100vh; }
+.error-msg { color: var(--danger); font-size: 13px; }
